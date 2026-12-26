@@ -1,0 +1,442 @@
+[
+  {
+    "id": "n4_kaeru",
+    "expression": "帰る",
+    "meanings": [
+      "to return home"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かえる"
+  },
+  {
+    "id": "n4_tsukuru",
+    "expression": "作る",
+    "meanings": [
+      "to make"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "つくる"
+  },
+  {
+    "id": "n4_okuru",
+    "expression": "送る",
+    "meanings": [
+      "to send"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "おくる"
+  },
+  {
+    "id": "n4_uketoru",
+    "expression": "受ける",
+    "meanings": [
+      "to receive"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "うける"
+  },
+  {
+    "id": "n4_kariru",
+    "expression": "借りる",
+    "meanings": [
+      "to borrow"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かりる"
+  },
+  {
+    "id": "n4_kaesu",
+    "expression": "返す",
+    "meanings": [
+      "to return"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かえす"
+  },
+  {
+    "id": "n4_tsuzukeru",
+    "expression": "続ける",
+    "meanings": [
+      "to continue"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "つづける"
+  },
+  {
+    "id": "n4_yameru",
+    "expression": "止める",
+    "meanings": [
+      "to stop"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "やめる"
+  },
+  {
+    "id": "n4_kangaeru",
+    "expression": "考える",
+    "meanings": [
+      "to think"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かんがえる"
+  },
+  {
+    "id": "n4_shinjiru",
+    "expression": "信じる",
+    "meanings": [
+      "to believe"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "しんじる"
+  },
+  {
+    "id": "n4_fuzoku",
+    "expression": "複雑",
+    "meanings": [
+      "complicated"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "ふくざつ"
+  },
+  {
+    "id": "n4_kantan",
+    "expression": "簡単",
+    "meanings": [
+      "easy"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かんたん"
+  },
+  {
+    "id": "n4_benri",
+    "expression": "便利",
+    "meanings": [
+      "convenient"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "べんり"
+  },
+  {
+    "id": "n4_shinpai",
+    "expression": "心配",
+    "meanings": [
+      "worry"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "しんぱい"
+  },
+  {
+    "id": "n4_kenkou",
+    "expression": "健康",
+    "meanings": [
+      "health"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "けんこう"
+  },
+  {
+    "id": "n4_byouki",
+    "expression": "病気",
+    "meanings": [
+      "illness"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "びょうき"
+  },
+  {
+    "id": "n4_ryokou",
+    "expression": "旅行",
+    "meanings": [
+      "travel"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "りょこう"
+  },
+  {
+    "id": "n4_kaigi",
+    "expression": "会議",
+    "meanings": [
+      "meeting"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かいぎ"
+  },
+  {
+    "id": "n4_shigoto",
+    "expression": "仕事",
+    "meanings": [
+      "job"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "しごと"
+  },
+  {
+    "id": "n4_seikatsu",
+    "expression": "生活",
+    "meanings": [
+      "daily life"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "せいかつ"
+  },
+  {
+    "id": "n4_shakai",
+    "expression": "社会",
+    "meanings": [
+      "society"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "しゃかい"
+  },
+  {
+    "id": "n4_bunka",
+    "expression": "文化",
+    "meanings": [
+      "culture"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "ぶんか"
+  },
+  {
+    "id": "n4_kankou",
+    "expression": "観光",
+    "meanings": [
+      "sightseeing"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かんこう"
+  },
+  {
+    "id": "n4_shizen",
+    "expression": "自然",
+    "meanings": [
+      "nature"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "しぜん"
+  },
+  {
+    "id": "n4_mondai",
+    "expression": "問題",
+    "meanings": [
+      "problem"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "もんだい"
+  },
+  {
+    "id": "n4_kankei",
+    "expression": "関係",
+    "meanings": [
+      "relationship"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かんけい"
+  },
+  {
+    "id": "n4_igi",
+    "expression": "意味",
+    "meanings": [
+      "meaning"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "いみ"
+  },
+  {
+    "id": "n4_keiken",
+    "expression": "経験",
+    "meanings": [
+      "experience"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "けいけん"
+  },
+  {
+    "id": "n4_tanoshii",
+    "expression": "楽しい",
+    "meanings": [
+      "fun"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "たのしい"
+  },
+  {
+    "id": "n4_kanashii",
+    "expression": "悲しい",
+    "meanings": [
+      "sad"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "かなしい"
+  },
+  {
+    "id": "n4_tsuyoi",
+    "expression": "強い",
+    "meanings": [
+      "strong"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "つよい"
+  },
+  {
+    "id": "n4_yowai",
+    "expression": "弱い",
+    "meanings": [
+      "weak"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "よわい"
+  },
+  {
+    "id": "n4_hayai",
+    "expression": "速い",
+    "meanings": [
+      "fast"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "はやい"
+  },
+  {
+    "id": "n4_osoi",
+    "expression": "遅い",
+    "meanings": [
+      "slow"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N4",
+    "reading": "おそい"
+  },
+  {
+    "id": "n4_kanji_kai",
+    "expression": "会",
+    "meanings": [
+      "meet"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "カイ / あ.う"
+  },
+  {
+    "id": "n4_kanji_sha",
+    "expression": "社",
+    "meanings": [
+      "company"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "シャ"
+  },
+  {
+    "id": "n4_kanji_ji",
+    "expression": "事",
+    "meanings": [
+      "matter"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "ジ / こと"
+  },
+  {
+    "id": "n4_kanji_bun",
+    "expression": "文",
+    "meanings": [
+      "writing"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "ブン"
+  },
+  {
+    "id": "n4_kanji_do",
+    "expression": "道",
+    "meanings": [
+      "road"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "ドウ / みち"
+  },
+  {
+    "id": "n4_kanji_sei",
+    "expression": "政",
+    "meanings": [
+      "politics"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "セイ"
+  },
+  {
+    "id": "n4_kanji_kan",
+    "expression": "観",
+    "meanings": [
+      "view"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "カン"
+  },
+  {
+    "id": "n4_kanji_an",
+    "expression": "安",
+    "meanings": [
+      "cheap"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "アン / やす.い"
+  },
+  {
+    "id": "n4_kanji_shin",
+    "expression": "心",
+    "meanings": [
+      "heart"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "シン / こころ"
+  },
+  {
+    "id": "n4_kanji_hou",
+    "expression": "法",
+    "meanings": [
+      "law"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N4",
+    "reading": "ホウ"
+  }
+]

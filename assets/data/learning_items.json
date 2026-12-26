@@ -1,0 +1,202 @@
+[
+  {
+    "id": "kanji_hi",
+    "expression": "日",
+    "reading": "ニチ / ひ",
+    "meanings": ["day", "sun"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_tsuki",
+    "expression": "月",
+    "reading": "ゲツ / つき",
+    "meanings": ["month", "moon"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_hito",
+    "expression": "人",
+    "reading": "ジン / ひと",
+    "meanings": ["person", "people"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_dai",
+    "expression": "大",
+    "reading": "ダイ / おお.きい",
+    "meanings": ["big", "large"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_shou",
+    "expression": "小",
+    "reading": "ショウ / ちい.さい",
+    "meanings": ["small", "little"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_yama",
+    "expression": "山",
+    "reading": "サン / やま",
+    "meanings": ["mountain"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_kawa",
+    "expression": "川",
+    "reading": "セン / かわ",
+    "meanings": ["river"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_gaku",
+    "expression": "学",
+    "reading": "ガク / まな.ぶ",
+    "meanings": ["study", "learning"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_shoku",
+    "expression": "食",
+    "reading": "ショク / た.べる",
+    "meanings": ["eat", "food"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kanji_sen",
+    "expression": "先",
+    "reading": "セン / さき",
+    "meanings": ["previous", "ahead"],
+    "type": "kanji",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_taberu",
+    "expression": "食べる",
+    "reading": "たべる",
+    "meanings": ["to eat"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_nomu",
+    "expression": "飲む",
+    "reading": "のむ",
+    "meanings": ["to drink"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_gakusei",
+    "expression": "学生",
+    "reading": "がくせい",
+    "meanings": ["student"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_sensei",
+    "expression": "先生",
+    "reading": "せんせい",
+    "meanings": ["teacher", "instructor"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_gakkou",
+    "expression": "学校",
+    "reading": "がっこう",
+    "meanings": ["school"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_nihon",
+    "expression": "日本",
+    "reading": "にほん",
+    "meanings": ["Japan"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "vocab_tomodachi",
+    "expression": "友達",
+    "reading": "ともだち",
+    "meanings": ["friend"],
+    "type": "vocabulary",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "hira_ai",
+    "expression": "あい",
+    "meanings": ["love"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "あ",
+    "focusRomanization": "a"
+  },
+  {
+    "id": "hira_ie",
+    "expression": "いえ",
+    "meanings": ["house"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "い",
+    "focusRomanization": "i"
+  },
+  {
+    "id": "hira_inu",
+    "expression": "いぬ",
+    "meanings": ["dog"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "ぬ",
+    "focusRomanization": "nu"
+  },
+  {
+    "id": "hira_neko",
+    "expression": "ねこ",
+    "meanings": ["cat"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "ね",
+    "focusRomanization": "ne"
+  },
+  {
+    "id": "kata_hotel",
+    "expression": "ホテル",
+    "meanings": ["hotel"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_konbini",
+    "expression": "コンビニ",
+    "meanings": ["convenience store"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_terebi",
+    "expression": "テレビ",
+    "meanings": ["television"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_pan",
+    "expression": "パン",
+    "meanings": ["bread"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  }
+]

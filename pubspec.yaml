@@ -1,0 +1,40 @@
+name: akari
+description: "Akari — offline-first Japanese micro-learning on device wake."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.2.1
+  http: ^1.6.0
+  jmdict_fast: 0.1.6
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# jmdict_fast 0.1.6 was codegen'd against FRB 2.11.1; ^2.11.1 otherwise
+# resolves to 2.12.0 and fails the runtime/codegen sanity check.
+dependency_overrides:
+  flutter_rust_bridge: 2.11.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/curriculum/kana_seeds.json
+    - assets/icons/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/akari_icon_teal_on_black.png
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: assets/icons/akari_icon_teal_on_black.png
+  remove_alpha_ios: true

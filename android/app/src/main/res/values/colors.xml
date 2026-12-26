@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lantern Night — deep teal ink + jade glow + coral spark -->
+    <color name="akari_night_deep">#FF061018</color>
+    <color name="akari_night_mid">#FF0C1F2E</color>
+    <color name="akari_night_card">#FF143047</color>
+    <color name="akari_jade">#FF2FE0C0</color>
+    <color name="akari_jade_dim">#FF1A9B88</color>
+    <color name="akari_coral">#FFFF5E4D</color>
+    <color name="akari_gold">#FFF0C75E</color>
+    <color name="akari_mist">#FFE8F2F7</color>
+    <color name="akari_mist_muted">#FF8BA7B8</color>
+    <color name="akari_mist_soft">#FF5E7A8C</color>
+    <color name="akari_glass_stroke">#33E8F2F7</color>
+	<color name="ic_launcher_background">#000000</color>
+</resources>

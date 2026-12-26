@@ -1,0 +1,362 @@
+[
+  {
+    "id": "n3_riyuu",
+    "expression": "理由",
+    "meanings": [
+      "reason"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "りゆう"
+  },
+  {
+    "id": "n3_mokuteki",
+    "expression": "目的",
+    "meanings": [
+      "purpose"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "もくてき"
+  },
+  {
+    "id": "n3_kekka",
+    "expression": "結果",
+    "meanings": [
+      "result"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "けっか"
+  },
+  {
+    "id": "n3_genin",
+    "expression": "原因",
+    "meanings": [
+      "cause"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "げんいん"
+  },
+  {
+    "id": "n3_koudou",
+    "expression": "行動",
+    "meanings": [
+      "action"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "こうどう"
+  },
+  {
+    "id": "n3_taido",
+    "expression": "態度",
+    "meanings": [
+      "attitude"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "たいど"
+  },
+  {
+    "id": "n3_kansha",
+    "expression": "感謝",
+    "meanings": [
+      "gratitude"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "かんしゃ"
+  },
+  {
+    "id": "n3_hyouka",
+    "expression": "評価",
+    "meanings": [
+      "evaluation"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "ひょうか"
+  },
+  {
+    "id": "n3_jitai",
+    "expression": "事態",
+    "meanings": [
+      "situation"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "じたい"
+  },
+  {
+    "id": "n3_taisaku",
+    "expression": "対策",
+    "meanings": [
+      "countermeasure"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "たいさく"
+  },
+  {
+    "id": "n3_bunseki",
+    "expression": "分析",
+    "meanings": [
+      "analysis"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "ぶんせき"
+  },
+  {
+    "id": "n3_kenkyuu",
+    "expression": "研究",
+    "meanings": [
+      "research"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "けんきゅう"
+  },
+  {
+    "id": "n3_hatten",
+    "expression": "発展",
+    "meanings": [
+      "development"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "はってん"
+  },
+  {
+    "id": "n3_riron",
+    "expression": "理論",
+    "meanings": [
+      "theory"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "りろん"
+  },
+  {
+    "id": "n3_jissai",
+    "expression": "実際",
+    "meanings": [
+      "reality"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "じっさい"
+  },
+  {
+    "id": "n3_jouken",
+    "expression": "条件",
+    "meanings": [
+      "condition"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "じょうけん"
+  },
+  {
+    "id": "n3_keikaku",
+    "expression": "計画",
+    "meanings": [
+      "plan"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "けいかく"
+  },
+  {
+    "id": "n3_seikou",
+    "expression": "成功",
+    "meanings": [
+      "success"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "せいこう"
+  },
+  {
+    "id": "n3_shippai",
+    "expression": "失敗",
+    "meanings": [
+      "failure"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "しっぱい"
+  },
+  {
+    "id": "n3_kadai",
+    "expression": "課題",
+    "meanings": [
+      "issue"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "かだい"
+  },
+  {
+    "id": "n3_kyouiku",
+    "expression": "教育",
+    "meanings": [
+      "education"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "きょういく"
+  },
+  {
+    "id": "n3_tradition",
+    "expression": "伝統",
+    "meanings": [
+      "tradition"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "でんとう"
+  },
+  {
+    "id": "n3_kokusai",
+    "expression": "国際",
+    "meanings": [
+      "international"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "こくさい"
+  },
+  {
+    "id": "n3_heiwa",
+    "expression": "平和",
+    "meanings": [
+      "peace"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "へいわ"
+  },
+  {
+    "id": "n3_anzen",
+    "expression": "安全",
+    "meanings": [
+      "safety"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "あんぜん"
+  },
+  {
+    "id": "n3_kanzen",
+    "expression": "完全",
+    "meanings": [
+      "perfect"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "かんぜん"
+  },
+  {
+    "id": "n3_jouzu",
+    "expression": "上手",
+    "meanings": [
+      "skillful"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "じょうず"
+  },
+  {
+    "id": "n3_heta",
+    "expression": "下手",
+    "meanings": [
+      "unskillful"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N3",
+    "reading": "へた"
+  },
+  {
+    "id": "n3_kanji_kan",
+    "expression": "関",
+    "meanings": [
+      "related"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "カン"
+  },
+  {
+    "id": "n3_kanji_kei",
+    "expression": "系",
+    "meanings": [
+      "system"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "ケイ"
+  },
+  {
+    "id": "n3_kanji_teki",
+    "expression": "的",
+    "meanings": [
+      "target"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "テキ"
+  },
+  {
+    "id": "n3_kanji_hyou",
+    "expression": "評",
+    "meanings": [
+      "evaluate"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "ヒョウ"
+  },
+  {
+    "id": "n3_kanji_ken",
+    "expression": "権",
+    "meanings": [
+      "authority"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "ケン"
+  },
+  {
+    "id": "n3_kanji_ron",
+    "expression": "論",
+    "meanings": [
+      "theory"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "ロン"
+  },
+  {
+    "id": "n3_kanji_ji",
+    "expression": "実",
+    "meanings": [
+      "reality"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "ジツ"
+  },
+  {
+    "id": "n3_kanji_tai",
+    "expression": "対",
+    "meanings": [
+      "opposite"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N3",
+    "reading": "タイ"
+  }
+]

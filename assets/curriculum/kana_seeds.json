@@ -1,0 +1,84 @@
+[
+  {
+    "id": "hira_ai",
+    "expression": "あい",
+    "meanings": ["love"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "あ",
+    "focusRomanization": "a"
+  },
+  {
+    "id": "hira_ie",
+    "expression": "いえ",
+    "meanings": ["house"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "い",
+    "focusRomanization": "i"
+  },
+  {
+    "id": "hira_inu",
+    "expression": "いぬ",
+    "meanings": ["dog"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "ぬ",
+    "focusRomanization": "nu"
+  },
+  {
+    "id": "hira_neko",
+    "expression": "ねこ",
+    "meanings": ["cat"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "ね",
+    "focusRomanization": "ne"
+  },
+  {
+    "id": "hira_uma",
+    "expression": "うま",
+    "meanings": ["horse"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "う",
+    "focusRomanization": "u"
+  },
+  {
+    "id": "hira_sakana",
+    "expression": "さかな",
+    "meanings": ["fish"],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "さ",
+    "focusRomanization": "sa"
+  },
+  {
+    "id": "kata_hotel",
+    "expression": "ホテル",
+    "meanings": ["hotel"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_konbini",
+    "expression": "コンビニ",
+    "meanings": ["convenience store"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_terebi",
+    "expression": "テレビ",
+    "meanings": ["television"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_pan",
+    "expression": "パン",
+    "meanings": ["bread"],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  }
+]

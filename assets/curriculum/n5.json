@@ -1,0 +1,863 @@
+[
+  {
+    "id": "kanji_hi",
+    "expression": "日",
+    "meanings": [
+      "day",
+      "sun"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ニチ / ひ"
+  },
+  {
+    "id": "kanji_tsuki",
+    "expression": "月",
+    "meanings": [
+      "month",
+      "moon"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ゲツ / つき"
+  },
+  {
+    "id": "kanji_hito",
+    "expression": "人",
+    "meanings": [
+      "person"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ジン / ひと"
+  },
+  {
+    "id": "kanji_dai",
+    "expression": "大",
+    "meanings": [
+      "big"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ダイ / おお.きい"
+  },
+  {
+    "id": "kanji_shou",
+    "expression": "小",
+    "meanings": [
+      "small"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ショウ / ちい.さい"
+  },
+  {
+    "id": "kanji_yama",
+    "expression": "山",
+    "meanings": [
+      "mountain"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "サン / やま"
+  },
+  {
+    "id": "kanji_kawa",
+    "expression": "川",
+    "meanings": [
+      "river"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "セン / かわ"
+  },
+  {
+    "id": "kanji_gaku",
+    "expression": "学",
+    "meanings": [
+      "study"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ガク / まな.ぶ"
+  },
+  {
+    "id": "kanji_shoku",
+    "expression": "食",
+    "meanings": [
+      "eat",
+      "food"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ショク / た.べる"
+  },
+  {
+    "id": "kanji_sen",
+    "expression": "先",
+    "meanings": [
+      "previous",
+      "ahead"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "セン / さき"
+  },
+  {
+    "id": "kanji_mizu",
+    "expression": "水",
+    "meanings": [
+      "water"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "スイ / みず"
+  },
+  {
+    "id": "kanji_hi2",
+    "expression": "火",
+    "meanings": [
+      "fire"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "カ / ひ"
+  },
+  {
+    "id": "kanji_ki",
+    "expression": "木",
+    "meanings": [
+      "tree",
+      "wood"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ボク / き"
+  },
+  {
+    "id": "kanji_ten",
+    "expression": "天",
+    "meanings": [
+      "heaven",
+      "sky"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "テン / あま"
+  },
+  {
+    "id": "kanji_chi",
+    "expression": "地",
+    "meanings": [
+      "ground",
+      "earth"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "チ / じ"
+  },
+  {
+    "id": "kanji_kou",
+    "expression": "口",
+    "meanings": [
+      "mouth"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "コウ / くち"
+  },
+  {
+    "id": "kanji_me",
+    "expression": "目",
+    "meanings": [
+      "eye"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "モク / め"
+  },
+  {
+    "id": "kanji_te",
+    "expression": "手",
+    "meanings": [
+      "hand"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "シュ / て"
+  },
+  {
+    "id": "kanji_ashi",
+    "expression": "足",
+    "meanings": [
+      "foot",
+      "leg"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ソク / あし"
+  },
+  {
+    "id": "kanji_iie",
+    "expression": "家",
+    "meanings": [
+      "house",
+      "home"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "カ / いえ"
+  },
+  {
+    "id": "kanji_jikan",
+    "expression": "時間",
+    "meanings": [
+      "time"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ジカン"
+  },
+  {
+    "id": "kanji_toshi",
+    "expression": "年",
+    "meanings": [
+      "year"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ネン / とし"
+  },
+  {
+    "id": "kanji_hon",
+    "expression": "本",
+    "meanings": [
+      "book"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "ホン / ほん"
+  },
+  {
+    "id": "kanji_eigo",
+    "expression": "英",
+    "meanings": [
+      "English"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "エイ"
+  },
+  {
+    "id": "kanji_kuni",
+    "expression": "国",
+    "meanings": [
+      "country"
+    ],
+    "type": "kanji",
+    "jlptLevel": "N5",
+    "reading": "コク / くに"
+  },
+  {
+    "id": "vocab_taberu",
+    "expression": "食べる",
+    "meanings": [
+      "to eat"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "たべる"
+  },
+  {
+    "id": "vocab_nomu",
+    "expression": "飲む",
+    "meanings": [
+      "to drink"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "のむ"
+  },
+  {
+    "id": "vocab_iku",
+    "expression": "行く",
+    "meanings": [
+      "to go"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "いく"
+  },
+  {
+    "id": "vocab_kuru",
+    "expression": "来る",
+    "meanings": [
+      "to come"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "くる"
+  },
+  {
+    "id": "vocab_miru",
+    "expression": "見る",
+    "meanings": [
+      "to see"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "みる"
+  },
+  {
+    "id": "vocab_kiku",
+    "expression": "聞く",
+    "meanings": [
+      "to hear"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "きく"
+  },
+  {
+    "id": "vocab_hanasu",
+    "expression": "話す",
+    "meanings": [
+      "to speak"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "はなす"
+  },
+  {
+    "id": "vocab_yomu",
+    "expression": "読む",
+    "meanings": [
+      "to read"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "よむ"
+  },
+  {
+    "id": "vocab_kaku",
+    "expression": "書く",
+    "meanings": [
+      "to write"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "かく"
+  },
+  {
+    "id": "vocab_kau",
+    "expression": "買う",
+    "meanings": [
+      "to buy"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "かう"
+  },
+  {
+    "id": "vocab_okiru",
+    "expression": "起きる",
+    "meanings": [
+      "to wake up"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "おきる"
+  },
+  {
+    "id": "vocab_neiru",
+    "expression": "寝る",
+    "meanings": [
+      "to sleep"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "ねる"
+  },
+  {
+    "id": "vocab_hataraku",
+    "expression": "働く",
+    "meanings": [
+      "to work"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "はたらく"
+  },
+  {
+    "id": "vocab_benkyou",
+    "expression": "勉強",
+    "meanings": [
+      "study"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "べんきょう"
+  },
+  {
+    "id": "vocab_gakusei",
+    "expression": "学生",
+    "meanings": [
+      "student"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "がくせい"
+  },
+  {
+    "id": "vocab_sensei",
+    "expression": "先生",
+    "meanings": [
+      "teacher"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "せんせい"
+  },
+  {
+    "id": "vocab_gakkou",
+    "expression": "学校",
+    "meanings": [
+      "school"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "がっこう"
+  },
+  {
+    "id": "vocab_nihon",
+    "expression": "日本",
+    "meanings": [
+      "Japan"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "にほん"
+  },
+  {
+    "id": "vocab_tomodachi",
+    "expression": "友達",
+    "meanings": [
+      "friend"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "ともだち"
+  },
+  {
+    "id": "vocab_kazoku",
+    "expression": "家族",
+    "meanings": [
+      "family"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "かぞく"
+  },
+  {
+    "id": "vocab_eki",
+    "expression": "駅",
+    "meanings": [
+      "station"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "えき"
+  },
+  {
+    "id": "vocab_densha",
+    "expression": "電車",
+    "meanings": [
+      "train"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "でんしゃ"
+  },
+  {
+    "id": "vocab_kuruma",
+    "expression": "車",
+    "meanings": [
+      "car"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "くるま"
+  },
+  {
+    "id": "vocab_machi",
+    "expression": "町",
+    "meanings": [
+      "town"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "まち"
+  },
+  {
+    "id": "vocab_tenki",
+    "expression": "天気",
+    "meanings": [
+      "weather"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "てんき"
+  },
+  {
+    "id": "vocab_ame",
+    "expression": "雨",
+    "meanings": [
+      "rain"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "あめ"
+  },
+  {
+    "id": "vocab_haru",
+    "expression": "春",
+    "meanings": [
+      "spring"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "はる"
+  },
+  {
+    "id": "vocab_natsu",
+    "expression": "夏",
+    "meanings": [
+      "summer"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "なつ"
+  },
+  {
+    "id": "vocab_aki",
+    "expression": "秋",
+    "meanings": [
+      "autumn"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "あき"
+  },
+  {
+    "id": "vocab_fuyu",
+    "expression": "冬",
+    "meanings": [
+      "winter"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "ふゆ"
+  },
+  {
+    "id": "vocab_oishii",
+    "expression": "美味しい",
+    "meanings": [
+      "delicious"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "おいしい"
+  },
+  {
+    "id": "vocab_takai",
+    "expression": "高い",
+    "meanings": [
+      "expensive"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "たかい"
+  },
+  {
+    "id": "vocab_yasui",
+    "expression": "安い",
+    "meanings": [
+      "cheap"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "やすい"
+  },
+  {
+    "id": "vocab_atarashii",
+    "expression": "新しい",
+    "meanings": [
+      "new"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "あたらしい"
+  },
+  {
+    "id": "vocab_furui",
+    "expression": "古い",
+    "meanings": [
+      "old"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "ふるい"
+  },
+  {
+    "id": "vocab_ookii",
+    "expression": "大きい",
+    "meanings": [
+      "big"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "おおきい"
+  },
+  {
+    "id": "vocab_chiisai",
+    "expression": "小さい",
+    "meanings": [
+      "small"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "ちいさい"
+  },
+  {
+    "id": "vocab_ii",
+    "expression": "良い",
+    "meanings": [
+      "good"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "よい"
+  },
+  {
+    "id": "vocab_warui",
+    "expression": "悪い",
+    "meanings": [
+      "bad"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "わるい"
+  },
+  {
+    "id": "vocab_kodomo",
+    "expression": "子供",
+    "meanings": [
+      "child"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "こども"
+  },
+  {
+    "id": "vocab_okane",
+    "expression": "お金",
+    "meanings": [
+      "money"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "おかね"
+  },
+  {
+    "id": "vocab_nihongo",
+    "expression": "日本語",
+    "meanings": [
+      "Japanese"
+    ],
+    "type": "vocabulary",
+    "jlptLevel": "N5",
+    "reading": "にほんご"
+  },
+  {
+    "id": "hira_ai",
+    "expression": "あい",
+    "meanings": [
+      "love"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "あ",
+    "focusRomanization": "a"
+  },
+  {
+    "id": "hira_ie",
+    "expression": "いえ",
+    "meanings": [
+      "house"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "い",
+    "focusRomanization": "i"
+  },
+  {
+    "id": "hira_inu",
+    "expression": "いぬ",
+    "meanings": [
+      "dog"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "ぬ",
+    "focusRomanization": "nu"
+  },
+  {
+    "id": "hira_neko",
+    "expression": "ねこ",
+    "meanings": [
+      "cat"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "ね",
+    "focusRomanization": "ne"
+  },
+  {
+    "id": "hira_uma",
+    "expression": "うま",
+    "meanings": [
+      "horse"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "う",
+    "focusRomanization": "u"
+  },
+  {
+    "id": "hira_sakana",
+    "expression": "さかな",
+    "meanings": [
+      "fish"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "さ",
+    "focusRomanization": "sa"
+  },
+  {
+    "id": "hira_yama",
+    "expression": "やま",
+    "meanings": [
+      "mountain"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "や",
+    "focusRomanization": "ya"
+  },
+  {
+    "id": "hira_kawa",
+    "expression": "かわ",
+    "meanings": [
+      "river"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "か",
+    "focusRomanization": "ka"
+  },
+  {
+    "id": "hira_hana",
+    "expression": "はな",
+    "meanings": [
+      "flower"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "は",
+    "focusRomanization": "ha"
+  },
+  {
+    "id": "hira_ki",
+    "expression": "き",
+    "meanings": [
+      "tree"
+    ],
+    "type": "hiragana",
+    "jlptLevel": "N5",
+    "focusCharacter": "き",
+    "focusRomanization": "ki"
+  },
+  {
+    "id": "kata_hotel",
+    "expression": "ホテル",
+    "meanings": [
+      "hotel"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_konbini",
+    "expression": "コンビニ",
+    "meanings": [
+      "convenience store"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_terebi",
+    "expression": "テレビ",
+    "meanings": [
+      "television"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_pan",
+    "expression": "パン",
+    "meanings": [
+      "bread"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_koohii",
+    "expression": "コーヒー",
+    "meanings": [
+      "coffee"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_raisu",
+    "expression": "ライス",
+    "meanings": [
+      "rice"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_bas",
+    "expression": "バス",
+    "meanings": [
+      "bus"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  },
+  {
+    "id": "kata_taxi",
+    "expression": "タクシー",
+    "meanings": [
+      "taxi"
+    ],
+    "type": "katakana",
+    "jlptLevel": "N5"
+  }
+]

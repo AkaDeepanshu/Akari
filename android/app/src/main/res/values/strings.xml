@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Akari</string>
+    <string name="widget_description">A premium Japanese learning card you can place and resize on your home screen.</string>
+    <string name="widget_label">Akari learning card</string>
+</resources>
